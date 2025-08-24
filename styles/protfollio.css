@@ -239,30 +239,42 @@ footer input[type="submit"] {
 }
 
 @media screen and (max-width: 576px) {
-	.skills-container {
+	.skills-container,
+	.resume-container,
+	footer,
+	.about-items,
+	.banner,
+	nav,
+	nav ul {
 		flex-direction: column;
 	}
-	.resume-container {
-		flex-direction: column;
+
+	nav > ul {
+		gap: 20px;
 	}
-	footer {
-		flex-direction: column;
-		padding: 0px;
+	.header {
+		background-image: none;
 	}
-  .about {
-    padding: 20px;
-  }
-  .about-items {
-    flex-direction: column;
-    gap: 20px;
-  }
+	.banner-profile-pic {
+		width: 100%;
+	}
+	.banner {
+		margin: 20px;
+	}
+	footer,
+	.about {
+		padding: 20px;
+	}
+	.about-items {
+		gap: 20px;
+	}
 
 	.footer-column {
 		width: 100%;
 	}
-  footer input[type="text"],
-footer input[type="email"], footer textarea {
-  width: calc(100% - 40px);
-}
-
+	footer input[type="text"],
+	footer input[type="email"],
+	footer textarea {
+		width: calc(100% - 40px);
+	}
 }
